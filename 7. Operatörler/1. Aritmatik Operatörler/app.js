@@ -1,0 +1,12 @@
+// Aritmatik Operatörler
+
+/*
++
+-
+*
+/
+%
+++
+--
+**
+*/
